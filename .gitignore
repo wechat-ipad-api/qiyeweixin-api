@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# 本地密钥 / 配置
+.env
+*.local
+
+# 系统
+.DS_Store
